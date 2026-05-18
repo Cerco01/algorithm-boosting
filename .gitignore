@@ -2,7 +2,7 @@ __pycache__
 .env
 .learn
 .vscode
+TODO.md
+theory/
 data/raw/*
 !data/raw/.gitkeep
-data/processed/*
-!data/processed/.gitkeep
